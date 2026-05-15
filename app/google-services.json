@@ -1,0 +1,17 @@
+{
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "rakstaseva",
+    "storage_bucket": "rakstaseva.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef123456",
+        "android_client_info": { "package_name": "com.mindmatrix.blood" }
+      },
+      "api_key": [ { "current_key": "AIzaSyCSDz9KWPu1AR3Y7Tr-FnWW_Su4uoGvSL8" } ]
+    }
+  ],
+  "configuration_version": "1"
+}
